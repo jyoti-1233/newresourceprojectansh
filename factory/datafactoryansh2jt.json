@@ -1,0 +1,16 @@
+{
+	"name": "datafactoryansh2jt",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3e581eab-36e3-451f-b42d-24c4788a7ac1",
+		"tenantId": "459fb67e-2334-4a5c-8722-c42eb8975f45"
+	}
+}
